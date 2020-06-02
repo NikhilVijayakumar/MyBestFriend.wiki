@@ -1,8 +1,7 @@
-1. App login view
 1. Log in with email and password. 
 1. Input validation for email and password
-1. Sign up button for navigating to the registration view. 
-1. On successful user navigate to cat listing view
+1. Sign up button for navigating to the [registration view](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Register). 
+1. On successful user navigate to [cat listing view](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Cat-listing)
 1. Currently, we are not using API for user management 
 1. User details are retrieved from SQLite using the Room Persistence Library
 
