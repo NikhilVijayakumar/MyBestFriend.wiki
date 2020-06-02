@@ -5,11 +5,11 @@ This is a sample demo project for Google's 30 Days of Kotlin. The app has a regi
 The app will have the following features
 
 1. [Splash](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Splash)
-1. [Login](https://thecatapi.com/)
-1. [Register](https://thecatapi.com/)
-1. [Cat listing](https://thecatapi.com/)
-1. [Cat detail](https://thecatapi.com/)
-1. [Preference ](https://thecatapi.com/)
+1. [Login](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Login)
+1. [Register](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Register)
+1. [Cat listing](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Cat-listing)
+1. [Cat detail](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Cat-detail)
+1. [Preference ](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Preference)
  
 
 
