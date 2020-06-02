@@ -1,7 +1,7 @@
 1. App registration view
 1. Save email and password. 
 1. Input validation for email and password
-1. On successful user navigate to Login
+1. On successful user navigate to [Login](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Login)
 1. Currently, we are not using API for user management 
 1. User details are stored in SQLite using the Room Persistence Library
 
