@@ -1,7 +1,7 @@
 1. Details of a cat from a specific breed
 1. Data is from [Cat details API](https://docs.thecatapi.com/example-by-breed)
 1. API data is cached locally in Room persistent storage
-1. Details are fetched from the cache based on user preferences(ie metric or imperial)
+1. Details are fetched from the cache based on user [preferences](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Preference)(ie metric or imperial)
 1. The color theme is dynamic based on image fetched
 1. The theme is updated using Jetpack Palette
 
