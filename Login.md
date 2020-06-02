@@ -1,5 +1,3 @@
-## Login
-
 1. App login view
 1. Log in with email and password. 
 1. Input validation for email and password
