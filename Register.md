@@ -16,11 +16,11 @@ Registration view is shown below
 1. Validate email format
 1. Validate password for the minimum length of 6 character 
 
-Login with empty email and password
+Registration with empty email and password error
 
 
 ![Register](https://github.com/NikhilVijayakumar/MyBestFriend/blob/master/screenshots/register_empty.png)
 
-Login with invalid email format and short password
+Registration with invalid email format and short password error
 
 ![Register](https://github.com/NikhilVijayakumar/MyBestFriend/blob/master/screenshots/register_error.png)
