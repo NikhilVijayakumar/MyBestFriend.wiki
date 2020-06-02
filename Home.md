@@ -4,10 +4,13 @@ This is a sample demo project for Google's 30 Days of Kotlin. The app has a regi
 
 The app will have the following features
 
-1. Splash 
-1. Login 
-1. Register 
-1. Cat listing   
-1. Cat detail  
-1. Preference 
+1. [Splash](https://github.com/NikhilVijayakumar/MyBestFriend/wiki/Splash)
+1. [Login](https://thecatapi.com/)
+1. [Register](https://thecatapi.com/)
+1. [Cat listing](https://thecatapi.com/)
+1. [Cat detail](https://thecatapi.com/)
+1. [Preference ](https://thecatapi.com/)
+ 
+
+
 
