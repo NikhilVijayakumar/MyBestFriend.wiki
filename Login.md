@@ -17,11 +17,11 @@ Login is shown below
 1. Validate email format
 1. Validate password for the minimum length of 6 character 
 
-Login with empty email and password
+Login with empty email and password error
 
 
 ![Login](https://github.com/NikhilVijayakumar/MyBestFriend/blob/master/screenshots/login_empty.png)
 
-Login with invalid email format and short password
+Login with invalid email format and short password error
 
 ![Login](https://github.com/NikhilVijayakumar/MyBestFriend/blob/master/screenshots/login_fomat.png)
