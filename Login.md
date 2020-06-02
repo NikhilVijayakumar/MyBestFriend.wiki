@@ -4,7 +4,7 @@
 1. Sign up button for navigating to the registration view. 
 1. On successful user navigate to cat listing view
 1. Currently, we are not using API for user management 
-1. User details are stored in SQLite using room API
+1. User details are retrieved from SQLite using the Room Persistence Library
 
 Login is shown below
 
